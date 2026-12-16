@@ -1,7 +1,7 @@
 
 ## ShopBot Desktop
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines\shopbot.jpg" alt="Description" width="600" />
+<img src="img-machines/shopbot.jpg" alt="ShopBot Desktop" width="600" />
 <div>
 <p>
 Fraiseuse/défonceuse numérique (CNC router) 3 axes, dédiée à l'usinage de matériaux tendres en grand format.<br>
@@ -14,7 +14,7 @@ Matériaux compatibles : bois massif, panneaux dérivés du bois (MDF, contrepla
 ## Tormach PCNC 1100
 
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines\tormach.jpg" alt="Description" width="500" />
+<img src="img-machines/tormach.jpg" alt="Tormach PCNC 1100" width="500" />
 <div>
 <p>
 Fraiseuse CNC 3 axes d'établi, dédiée à l'usinage de métal (bâti fonte, guidages hydrodynamiques, cône de broche R8).  <br>
@@ -27,7 +27,7 @@ Matériaux compatibles : aluminium, laiton, aciers doux, inox, acétal (Delrin) 
 
 ## Pocket NC V2-10
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines\pocket_nc.jpg" alt="Description" width="500" />
+<img src="img-machines/pocket_nc.jpg" alt="Pocket NC V2-10" width="500" />
 <div>
 <p>
 Microfraiseuse CNC de bureau à 5 axes (3 axes linéaires X, Y, Z + 2 axes rotatifs A, B), permettant l'usinage simultané sur presque toutes les faces d'une pièce en un seul montage.<br>  

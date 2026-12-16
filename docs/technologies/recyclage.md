@@ -3,7 +3,7 @@
 ## Holipress :
 
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines\holipress.jpg" alt="Description" width="300" />
+<img src="img-machines/holipress.jpg" alt="Holipress" width="300" />
 <div>
 <p>
 La presse à injection plastique permet de fabriquer des objets en plastique de manière rapide, précise et reproductible. <br>
@@ -17,7 +17,7 @@ Au fablab, cette machine vous offre la possibilité de créer vos propres pièce
 ## Composer 450 3Devo : 
 
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines\3devo.jpg" alt="Description" width="300" />
+<img src="img-machines/3devo.jpg" alt="Composer 450 3Devo" width="300" />
 <div>
 <p>
 La 3Devo permet de créer du filament d’impression 3D à partir de déchets de plastiques broyés.<br>

@@ -21,7 +21,7 @@ Matière(s) conseillé(s) | Utilisation
 
 ![](images/choix_mat/comparatif_matieres.svg){ width="600"  style="display: block; margin: 0 auto" }
 
-**Facilité d'impression** : réquence d'échecs d'impression; adhérence au plateau, f, précision, etc.
+**Facilité d'impression** : fréquence d'échecs d'impression, adhérence au plateau, précision, etc.
 
 **Qualité visuelle** :  rendu de l'objet fini sans post-traitement.
 
@@ -41,7 +41,7 @@ Matière(s) conseillé(s) | Utilisation
 ### Description
 
 Le PLA (Polylactic Acid) est le plastique le plus utilisé en impression 3D.  
-Ce matériau biosourcé issu de l’amidon (maïs, canne à sucre) est idéal pour une majorité d’applications ne nécéssitant pas de résistance mécanique , thermique ou chimique.  
+Ce matériau biosourcé issu de l’amidon (maïs, canne à sucre) est idéal pour une majorité d’applications ne nécessitant pas de résistance mécanique, thermique ou chimique.  
 L’intérêt de ce matériau est sa simplicité  d’utilisation et d'impression.  
 Il est facile à imprimer , ne pose pas de difficultés d’adhérence (pas de warping) et offre une excellente liaison intercouches.  
 C’est également un matériau qui ne produit pas de COV toxique pendant l’impression. Disponible en large panel de couleurs. 
@@ -50,23 +50,23 @@ C’est également un matériau qui ne produit pas de COV toxique pendant l’im
 
 <table style="width: 100%; border-collapse: collapse;">
   <tr>
-    <th style="text-align: center; padding: 15px; border-right: 1px solid #d0d0d0; background-color: #f0f8fa; font-size: 18px; font-weight: 700;"> Avantages</th>
-    <th style="text-align: center; padding: 15px; background-color: #fff5f0; font-size: 18px; font-weight: 700;"> Limites</th>
+    <th style="text-align: center; padding: 15px; border-right: 1px solid var(--md-default-fg-color--lightest); background-color: rgba(0, 150, 200, 0.10); font-size: 18px; font-weight: 700;"> Avantages</th>
+    <th style="text-align: center; padding: 15px; background-color: rgba(255, 120, 50, 0.10); font-size: 18px; font-weight: 700;"> Limites</th>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Bonne imprimabilité</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Faible résistance à la chaleur max 60°</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bonne imprimabilité</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Faible résistance à la chaleur max 60°</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Large panel de couleurs et rendus</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Faible résistance à la flexion 100 Mpa</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Large panel de couleurs et rendus</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Faible résistance à la flexion 100 Mpa</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Simple à post-traiter (ponçage, peinture, etc.)</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Peu flexible, tend à se casser</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Simple à post-traiter (ponçage, peinture, etc.)</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Peu flexible, tend à se casser</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; font-size: 16px;">Biosourcé et peu polluant</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Biosourcé et peu polluant</td>
     <td style="text-align: center; padding: 12px; font-size: 16px;">Peu durable en environnement chaud</td>
   </tr>
 </table>
@@ -89,23 +89,23 @@ Il est particulièrement adapté aux pièces fonctionnelles, aux boîtiers et au
 
 <table style="width: 100%; border-collapse: collapse;">
   <tr>
-    <th style="text-align: center; padding: 15px; border-right: 1px solid #d0d0d0; background-color: #f0f8fa; font-size: 18px; font-weight: 700;">Avantages</th>
-    <th style="text-align: center; padding: 15px; background-color: #fff5f0; font-size: 18px; font-weight: 700;">Limites</th>
+    <th style="text-align: center; padding: 15px; border-right: 1px solid var(--md-default-fg-color--lightest); background-color: rgba(0, 150, 200, 0.10); font-size: 18px; font-weight: 700;">Avantages</th>
+    <th style="text-align: center; padding: 15px; background-color: rgba(255, 120, 50, 0.10); font-size: 18px; font-weight: 700;">Limites</th>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Bon compromis entre résistance et facilité d'impression</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Formation fréquente de cheveux d'ange</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bon compromis entre résistance et facilité d'impression</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Formation fréquente de cheveux d'ange</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Bonne résistance aux chocs</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Rendu brillant mettant en évidence les défauts</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bonne résistance aux chocs</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Rendu brillant mettant en évidence les défauts</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Bonne adhérence entre les couches</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Résistance thermique limitée</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bonne adhérence entre les couches</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Résistance thermique limitée</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; font-size: 16px;">Bonne résistance chimique et à l'humidité</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bonne résistance chimique et à l'humidité</td>
     <td style="text-align: center; padding: 12px; font-size: 16px;">Adhérence au plateau à régler correctement</td>
   </tr>
 </table>
@@ -128,23 +128,23 @@ Il est particulièrement adapté aux grips, semelles, courroies, coques et pièc
 
 <table style="width: 100%; border-collapse: collapse;">
   <tr>
-    <th style="text-align: center; padding: 15px; border-right: 1px solid #d0d0d0; background-color: #f0f8fa; font-size: 18px; font-weight: 700;">Avantages</th>
-    <th style="text-align: center; padding: 15px; background-color: #fff5f0; font-size: 18px; font-weight: 700;">Limites</th>
+    <th style="text-align: center; padding: 15px; border-right: 1px solid var(--md-default-fg-color--lightest); background-color: rgba(0, 150, 200, 0.10); font-size: 18px; font-weight: 700;">Avantages</th>
+    <th style="text-align: center; padding: 15px; background-color: rgba(255, 120, 50, 0.10); font-size: 18px; font-weight: 700;">Limites</th>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Très flexible et élastique</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Plus difficile à imprimer qu'un matériau rigide</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Très flexible et élastique</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Plus difficile à imprimer qu'un matériau rigide</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Excellente résistance aux chocs et à la déchirure</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Vitesse d'impression réduite</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Excellente résistance aux chocs et à la déchirure</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Vitesse d'impression réduite</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Bonne résistance à l'usure</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Sensible à l'humidité</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bonne résistance à l'usure</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Sensible à l'humidité</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; font-size: 16px;">Amortissement des vibrations</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Amortissement des vibrations</td>
     <td style="text-align: center; padding: 12px; font-size: 16px;">Géométries complexes plus difficiles à imprimer</td>
   </tr>
 </table>
@@ -167,23 +167,23 @@ L’ABS reste cependant difficile à imprimer en raison des variations thermique
 
 <table style="width: 100%; border-collapse: collapse;">
   <tr>
-    <th style="text-align: center; padding: 15px; border-right: 1px solid #d0d0d0; background-color: #f0f8fa; font-size: 18px; font-weight: 700;">Avantages</th>
-    <th style="text-align: center; padding: 15px; background-color: #fff5f0; font-size: 18px; font-weight: 700;">Limites</th>
+    <th style="text-align: center; padding: 15px; border-right: 1px solid var(--md-default-fg-color--lightest); background-color: rgba(0, 150, 200, 0.10); font-size: 18px; font-weight: 700;">Avantages</th>
+    <th style="text-align: center; padding: 15px; background-color: rgba(255, 120, 50, 0.10); font-size: 18px; font-weight: 700;">Limites</th>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Bonne résistance mécanique</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Difficile à imprimer</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bonne résistance mécanique</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Difficile à imprimer</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Très bonne résistance à la chaleur</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Risque important de warping</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Très bonne résistance à la chaleur</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Risque important de warping</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Bonne résistance aux chocs</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Sensible aux variations thermiques</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bonne résistance aux chocs</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Sensible aux variations thermiques</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; font-size: 16px;">Facile à poncer et à peindre</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Facile à poncer et à peindre</td>
     <td style="text-align: center; padding: 12px; font-size: 16px;">Émissions de COV pendant l'impression</td>
   </tr>
 </table>
@@ -206,23 +206,23 @@ Le principal point de vigilance du PA est sa forte sensibilité à l’humidité
 
 <table style="width: 100%; border-collapse: collapse;">
   <tr>
-    <th style="text-align: center; padding: 15px; border-right: 1px solid #d0d0d0; background-color: #f0f8fa; font-size: 18px; font-weight: 700;">Avantages</th>
-    <th style="text-align: center; padding: 15px; background-color: #fff5f0; font-size: 18px; font-weight: 700;">Limites</th>
+    <th style="text-align: center; padding: 15px; border-right: 1px solid var(--md-default-fg-color--lightest); background-color: rgba(0, 150, 200, 0.10); font-size: 18px; font-weight: 700;">Avantages</th>
+    <th style="text-align: center; padding: 15px; background-color: rgba(255, 120, 50, 0.10); font-size: 18px; font-weight: 700;">Limites</th>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Bonne résistance mécanique</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Très sensible à l'humidité</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bonne résistance mécanique</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Très sensible à l'humidité</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Excellente résistance au frottement et à l'usure</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Séchage nécessaire avant impression</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Excellente résistance au frottement et à l'usure</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Séchage nécessaire avant impression</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Bonne résistance aux chocs</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Stabilité dimensionnelle plus difficile à maîtriser</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bonne résistance aux chocs</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Stabilité dimensionnelle plus difficile à maîtriser</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; font-size: 16px;">Bonne résistance chimique</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bonne résistance chimique</td>
     <td style="text-align: center; padding: 12px; font-size: 16px;">Impression plus exigeante que le PLA et le PETG</td>
   </tr>
 </table>
@@ -245,23 +245,23 @@ Une enceinte fermée ainsi qu’un plateau fortement chauffé sont recommandés 
 
 <table style="width: 100%; border-collapse: collapse;">
   <tr>
-    <th style="text-align: center; padding: 15px; border-right: 1px solid #d0d0d0; background-color: #f0f8fa; font-size: 18px; font-weight: 700;">Avantages</th>
-    <th style="text-align: center; padding: 15px; background-color: #fff5f0; font-size: 18px; font-weight: 700;">Limites</th>
+    <th style="text-align: center; padding: 15px; border-right: 1px solid var(--md-default-fg-color--lightest); background-color: rgba(0, 150, 200, 0.10); font-size: 18px; font-weight: 700;">Avantages</th>
+    <th style="text-align: center; padding: 15px; background-color: rgba(255, 120, 50, 0.10); font-size: 18px; font-weight: 700;">Limites</th>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Excellente résistance mécanique</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Très difficile à imprimer</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Excellente résistance mécanique</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Très difficile à imprimer</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Excellente résistance aux chocs</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Températures d'impression très élevées</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Excellente résistance aux chocs</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Températures d'impression très élevées</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Très bonne résistance à la chaleur</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Enceinte fermée nécessaire</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Très bonne résistance à la chaleur</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Enceinte fermée nécessaire</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; font-size: 16px;">Bonne stabilité dimensionnelle</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bonne stabilité dimensionnelle</td>
     <td style="text-align: center; padding: 12px; font-size: 16px;">Nécessite une imprimante performante</td>
   </tr>
 </table>
@@ -284,23 +284,23 @@ Comme l’ABS, l’ASA reste cependant sensible aux variations thermiques lors d
 
 <table style="width: 100%; border-collapse: collapse;">
   <tr>
-    <th style="text-align: center; padding: 15px; border-right: 1px solid #d0d0d0; background-color: #f0f8fa; font-size: 18px; font-weight: 700;">Avantages</th>
-    <th style="text-align: center; padding: 15px; background-color: #fff5f0; font-size: 18px; font-weight: 700;">Limites</th>
+    <th style="text-align: center; padding: 15px; border-right: 1px solid var(--md-default-fg-color--lightest); background-color: rgba(0, 150, 200, 0.10); font-size: 18px; font-weight: 700;">Avantages</th>
+    <th style="text-align: center; padding: 15px; background-color: rgba(255, 120, 50, 0.10); font-size: 18px; font-weight: 700;">Limites</th>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Excellente résistance aux UV</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Difficile à imprimer</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Excellente résistance aux UV</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Difficile à imprimer</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Bonne résistance aux conditions extérieures</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Sensible aux variations thermiques lors de l'impression</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bonne résistance aux conditions extérieures</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Sensible aux variations thermiques lors de l'impression</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Bonne résistance mécanique</td>
-    <td style="text-align: center; padding: 12px; border-bottom: 1px solid #e0e0e0; font-size: 16px;">Risque de warping</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bonne résistance mécanique</td>
+    <td style="text-align: center; padding: 12px; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Risque de warping</td>
   </tr>
   <tr>
-    <td style="text-align: center; padding: 12px; border-right: 1px solid #d0d0d0; font-size: 16px;">Bon vieillissement dans le temps</td>
+    <td style="text-align: center; padding: 12px; border-right: 1px solid var(--md-default-fg-color--lightest); font-size: 16px;">Bon vieillissement dans le temps</td>
     <td style="text-align: center; padding: 12px; font-size: 16px;">Émissions de COV pendant l'impression</td>
   </tr>
 </table>

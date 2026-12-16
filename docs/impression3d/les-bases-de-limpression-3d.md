@@ -1,6 +1,6 @@
 # Les bases de l'impression 3D
 
-## Les procedés de fabrication additive  
+## Les procédés de fabrication additive  
 L'impression 3D, aussi appelée **fabrication additive** peut être regroupée en 7 grandes familles:
 
 VAT PHOTOPOLYMERISATION  
@@ -21,7 +21,7 @@ Dans le même temps, il est progressivement déposé de manière structurée sur
 
 
 IMPRESSION 3D SUR LIT DE POUDRE  
-La méthode d’impression 3D sur lit de poudre ou Power Bed Fusion (PBF) utilise une source de chaleur, principalement un laser ou un faisceau d’électrons, pour fusionner les particules de poudre couche par couche jusqu’à ce qu’une pièce solide soit créée. Cette technique crée des pièces avec précision et permet la fabrication de diverses pièces aux géométries complexes. Les fabricants peuvent bénéficier de cette technique de fabrication grâce à ses nombreux matériaux disponibles pour la production, la liberté de conception et ses capacités de production. Cette méthode de fabrication industrielle est idéale pour le prototypage et la production de pièces finies.
+La méthode d’impression 3D sur lit de poudre ou Powder Bed Fusion (PBF) utilise une source de chaleur, principalement un laser ou un faisceau d’électrons, pour fusionner les particules de poudre couche par couche jusqu’à ce qu’une pièce solide soit créée. Cette technique crée des pièces avec précision et permet la fabrication de diverses pièces aux géométries complexes. Les fabricants peuvent bénéficier de cette technique de fabrication grâce à ses nombreux matériaux disponibles pour la production, la liberté de conception et ses capacités de production. Cette méthode de fabrication industrielle est idéale pour le prototypage et la production de pièces finies.
 
 MATERIAL JETTING  
 Le material jetting est le processus de dépôt de matière sur une surface sous forme de gouttelettes. Similaire à une imprimante à papier à jet d’encre typique, mais appliquée couche par couche sur une plate-forme de fabrication, puis durcie par la lumière UV.
@@ -34,7 +34,7 @@ Le material jetting peut être effectué avec de nombreux matériaux, y compris 
 ![](images/Fab-Ad-Technos-2.svg){ width="1000"  style="display: block; margin: 0 auto" }
 
 ---
-BLINDER JETTING  
+BINDER JETTING  
 Le Binder Jetting est une méthode d'impression 3D qui utilise deux matériaux : une poudre et un liant. Elle consiste à pulvériser sélectivement le liant sur la couche de poudre et par conséquent lier les particules entre-elles. Tout comme la stéréolithographie, ce procédé offre la possibilité de créer des formes géométriques complexes comparativement à l’extrusion (surplombs, contre-dépouilles, …) car il n’est pas nécessaire d’avoir recours à des supports de fabrication.
 
 SHEET LAMINATION  

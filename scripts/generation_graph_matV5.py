@@ -428,7 +428,7 @@ def generate_dotplot(
 
 def main():
     # Les fichiers SVG sont créés dans le même dossier que ce script.
-    script_dir = Path(__file__).resolve().parent
+    script_dir = Path(__file__).resolve().parent.parent / "docs" / "impression3d" / "images" / "choix_mat"
 
     # --- 1) Un radar par matériau ----------------------------------------
     for material in MATERIALS:

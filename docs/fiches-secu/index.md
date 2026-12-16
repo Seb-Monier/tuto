@@ -11,7 +11,7 @@ Les fiches de données de sécurité permettent de connaître les risques, les p
 Avant toute manipulation, consultez les fiches liées à la matière ou à l’outil que vous souhaitez utiliser.
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin: 36px 0;">
-  <div style="border: 1px solid #d9e2ec; text-align: center; border-radius: 12px; padding: 24px; background: linear-gradient(180deg, #ffffff, #eef7ff); min-height: 210px;">
+  <div style="border: 1px solid var(--md-default-fg-color--lightest); text-align: center; border-radius: 12px; padding: 24px; background: linear-gradient(180deg, rgba(60, 130, 255, 0.02), rgba(60, 130, 255, 0.10)); min-height: 210px;">
     <h3 style="margin-top: 0;">Matières</h3>
     <p style="line-height: 1.6;">
       Retrouvez les documents de sécurité associés aux matériaux disponibles : plastiques, résines, métaux, colles, abrasifs...
@@ -21,7 +21,7 @@ Avant toute manipulation, consultez les fiches liées à la matière ou à l’o
     </p>
   </div>
 
-  <div style="border: 1px solid #d9e2ec; text-align: center; border-radius: 12px; padding: 24px; background: linear-gradient(180deg, #ffffff, #eef7ff); min-height: 210px;">
+  <div style="border: 1px solid var(--md-default-fg-color--lightest); text-align: center; border-radius: 12px; padding: 24px; background: linear-gradient(180deg, rgba(60, 130, 255, 0.02), rgba(60, 130, 255, 0.10)); min-height: 210px;">
     <h3 style="margin-top: 0;">Machines</h3>
     <p style="line-height: 1.6;">
       Accédez aux informations de sécurité liées à l’usage des machines : imprimantes 3D, découpe laser, fraiseuses, machines de recyclage...

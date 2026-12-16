@@ -11,18 +11,18 @@
 # The site_name is shown in the page header and the browser window title
 #
 # Read more: https://zensical.org/docs/setup/basics/#site_name
-site_name = "Platerformes Techniques"
+site_name = "Plateformes Techniques"
 
 # The site_description is included in the HTML head and should contain a
 # meaningful description of the site content for use by search engines.
 #
 # Read more: https://zensical.org/docs/setup/basics/#site_description
-site_description = "Aide concernant l'utilisation des platerfomes technologique"
+site_description = "Aide concernant l'utilisation des plateformes technologiques"
 
 # The site_author attribute. This is used in the HTML head element.
 #
 # Read more: https://zensical.org/docs/setup/basics/#site_author
-site_author = "<Monier Sebastien>"
+site_author = "Monier Sebastien"
 
 # The site_url is the canonical URL for your site. When building online
 # documentation you should set this.

@@ -2,7 +2,7 @@
 
 ## Niryo Ned 2 (avec Vision Set et convoyeur)
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines\ned2.png" alt="Description" width="900" />
+<img src="img-machines/ned2.png" alt="Niryo Ned 2 (avec Vision Set et convoyeur)" width="900" />
 <div>
 <p>
 Bras robotique collaboratif (cobot) 6 axes open-source, dédié à l'éducation, la recherche et le prototypage Industrie 4.0. Structure aluminium, basé sur Raspberry Pi 4 sous Ubuntu/ROS.<br>
@@ -14,7 +14,7 @@ Charge utile : 300 g. Portée max : 440-490 mm. Répétabilité : ±0,5 mm. Prog
 
 ## TurtleBot3 Waffle
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines\turtlebot3-waffle.jpg" alt="Description" width="600" />
+<img src="img-machines/turtlebot3-waffle.jpg" alt="TurtleBot3 Waffle" width="600" />
 <div>
 <p>
 Robot mobile mini terrestre à entraînement différentiel, open-source et basé sur ROS, dédié à l'apprentissage de la robotique mobile (SLAM, navigation autonome, cartographie).<br>
@@ -25,7 +25,7 @@ Robot mobile mini terrestre à entraînement différentiel, open-source et basé
 
 ## KUKA ready2_educate
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines\kuka.jpg" alt="Description" width="600" />
+<img src="img-machines/kuka.jpg" alt="KUKA ready2_educate" width="600" />
 <div>
 <p>
 Cellule mobile de formation à la robotique industrielle, intégrant un bras 6 axes KUKA KR 3 AGILUS (petit robot industriel) et son armoire de commande KR C4/KR C5.<br>
@@ -36,7 +36,7 @@ Préconfigurée pour l'enseignement : préhenseur, magasin de cubes, plateau d'a
 
 ## MiR100 avec bras UR5e
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines\mir100-ur5e.jpg" alt="Description" width="600" />
+<img src="img-machines/mir100-ur5e.jpg" alt="MiR100 avec bras UR5e" width="600" />
 <div>
 <p>
 Robot mobile autonome (AMR) MiR100 : charge utile de 100 kg (jusqu'à 300 kg en remorquage), vitesse max. 1,5 m/s, autonomie d'environ 10h ou 20 km, navigation autonome par cartographie et évitement d'obstacles 360°.<br>
@@ -47,7 +47,7 @@ Robot mobile autonome (AMR) MiR100 : charge utile de 100 kg (jusqu'à 300 kg en 
 
 ## TIAGo++ (PAL Robotics)
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines\tiago.jpg" alt="Description" width="600" />
+<img src="img-machines/tiago.jpg" alt="TIAGo++ (PAL Robotics)" width="600" />
 <div>
 <p>
 Robot mobile manipulateur bi-bras, développé par PAL Robotics (Espagne), entièrement basé sur ROS, dédié à la recherche en robotique de service, manipulation mobile et interaction homme-robot.<br>

@@ -28,7 +28,7 @@ hide:
 
 
 
-  <div style="border: 1px solid #cbd5e1; border-radius: 10px; padding: 2px; background: #eef6ff; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 100%; font-size: 0.8rem;">
+  <div style="border: 1px solid var(--md-default-fg-color--lightest); border-radius: 10px; padding: 2px; background: rgba(60, 130, 255, 0.10); text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 100%; font-size: 0.8rem;">
     <div>
     <p><a href="impression3d/index.md" class="md-button md-button--primary" style="font-size: 1rem; padding: 0.4rem 1rem;">Impression 3D</a></p>
       <p>Premiers pas<br>
@@ -37,7 +37,7 @@ hide:
     </div>
   </div>
 
-  <div style="border: 1px solid #cbd5e1; border-radius: 10px; padding: 2px; background: #f0ffed; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 100%; font-size: 0.8rem;">
+  <div style="border: 1px solid var(--md-default-fg-color--lightest); border-radius: 10px; padding: 2px; background: rgba(60, 200, 80, 0.10); text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 100%; font-size: 0.8rem;">
     <div>
     <p><a href="fusion360/index.md" class="md-button md-button--primary" style="font-size: 1rem; padding: 0.4rem 1rem;">Fusion 360</a></p>
       <p>
@@ -47,7 +47,7 @@ hide:
     </div>
   </div>
 
-  <div style="border: 1px solid #cbd5e1; border-radius: 10px; padding: 2px; background: #fff9ed; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 100%; font-size: 0.8rem;">
+  <div style="border: 1px solid var(--md-default-fg-color--lightest); border-radius: 10px; padding: 2px; background: rgba(255, 180, 40, 0.12); text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 100%; font-size: 0.8rem;">
     <div>
     <p><a href="fiches-secu/index.md" class="md-button md-button--primary" style="font-size: 1rem; padding: 0.4rem 1rem;">Sécurité</a></p>
       <p>Fiches de sécurité<br> Règles<br> Bonnes pratiques</p>

@@ -11,7 +11,7 @@ Cette technologie permet de réaliser des géométries complexes, des structures
 **Matériaux** : Elle utilise divers supports tels que les plastiques (PLA, ABS, Nylon), les métaux (acier inoxydable, titane, Inconel) et les céramiques.  
 **Avantages** : Elle offre une grande flexibilité de conception, réduit les déchets de production et permet le prototypage rapide ainsi que la fabrication de petites séries industrielles.  
 **Applications** : Les secteurs clés incluent l'aéronautique, le médical (prothèses, implants), l'automobile et la production de pièces de rechange sur demande.  
-**Principales familles de procédés** : dépôt de fil fondu (FDM), stéréolithographie (SLA), fusion sur lit de poudre (SLS), projection de liant (Polyjet), projection de matière (Binder jetting), dépôt d'énergie dirigée (DED)  
+**Principales familles de procédés** : dépôt de fil fondu (FDM), stéréolithographie (SLA), fusion sur lit de poudre (SLS), projection de matière (Polyjet / Material jetting), projection de liant (Binder jetting), dépôt d'énergie dirigée (DED)  
 
 ## Machines disponibles :
 ### FDM (Fused Deposition Modeling)
@@ -23,7 +23,7 @@ Inconvénient : résolution limitée, finition de surface moins lisse.
 #### Bambulab X1C
 <!--div style="display: flex; align-items: center; gap: 20px;flex-direction: row-reverse;"-->
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines\bambulabX1_.jpg" alt="Description" width=200" />
+<img src="img-machines/bambulabX1_.jpg" alt="Bambulab X1C" width="200" />
 <div>
 <p>
 Imprimante 3D FDM (dépôt de fil fondu), avec une vitesse d'impression rapide et un volume maximal de 256 x 256 x 256 mm.<br>
@@ -35,7 +35,7 @@ Matériaux compatibles : PLA, PETG, ABS, ASA, TPU, PC, PP et PA.<br>
 #### Prusa XL
 <!--div style="display: flex; align-items: center; gap: 20px;flex-direction: row-reverse;"-->
 <div style="display: flex; align-items: center; gap: 20px;">
-    <img src="img-machines/prusa-xl.jpg" alt="Description" width="500" />
+    <img src="img-machines/prusa-xl.jpg" alt="Prusa XL" width="500" />
     <div>
     <p>
 Imprimante 3D FDM (dépôt de fil fondu), de type CoreXY, avec un volume maximal de 360 x 360 x 360 mm.<br>
@@ -47,7 +47,7 @@ Matériaux compatibles : PLA, PETG, ABS, ASA, TPU, PC, PA et matériaux chargés
 
 #### Markforged Mark Two
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines/mark-two.jpg" alt="Description" width="800" />
+<img src="img-machines/mark-two.jpg" alt="Markforged Mark Two" width="800" />
 <div>
 <p>
 Imprimante 3D FDM utilisant la technologie CFR (Continuous Fiber Reinforcement / fabrication par filament continu) : une seconde buse dépose une fibre continue (carbone, verre, Kevlar) au sein d'une matrice thermoplastique, pour des pièces aussi résistantes que de l'aluminium usiné.<br>
@@ -59,7 +59,7 @@ Matériaux compatibles : Onyx (nylon chargé fibre de carbone courte), Nylon, ai
 
 #### Lynxter S600D
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines/linxter.png" alt="Description" width="400" />
+<img src="img-machines/linxter.png" alt="Lynxter S600D" width="400" />
 <div>
 <p>
 Imprimante 3D industrielle modulaire et multi-procédés (française) : selon la tête-outil installée, elle imprime par extrusion de filament thermoplastique (FDM/FFF), de silicone/polyuréthane liquide, ou de pâte céramique.<br>
@@ -76,7 +76,7 @@ Inconvénient : matériaux limités, post-traitement compliqué (nettoyage et du
 
 #### FormLabs Form 3
 <div style="display: flex; align-items: center; gap: 20px;">
-<img src="img-machines/formlabs.jpg" alt="Description" width="500" />
+<img src="img-machines/formlabs.jpg" alt="FormLabs Form 3" width="500" />
 <div>
 <p>
 Imprimante 3D SLA (stéréolithographie) utilisant la technologie LFS (Low Force Stereolithography) : un laser polymérise une résine photosensible couche par couche, pour un excellent état de surface et une haute précision.<br>
