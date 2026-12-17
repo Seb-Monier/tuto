@@ -9,10 +9,8 @@ permissions:
   pages: write
   id-token: write
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  # 1. Construit le site
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/configure-pages@v6
@@ -25,5 +23,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
+  # 2. Le publie (tâche séparée : sinon GitHub ne trouve pas toujours le site construit)
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - uses: actions/deploy-pages@v5
         id: deployment
